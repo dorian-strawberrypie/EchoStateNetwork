@@ -8,7 +8,7 @@
 > 
 > The experiments will investigate:
 > 
-> - Forecasting accuracy at different prediction horizons (e.g. 1, 6, 24, and 72 hours).
+> - Forecasting accuracy at different prediction horizons (e.g. 1, 6, 24 hours).
 > 
 > - The effect of reservoir size and spectral radius on prediction performance.
 > 
